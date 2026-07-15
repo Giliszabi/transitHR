@@ -35,3 +35,20 @@ HTTP Basic Auth-tal védett demó HTML kiszolgálás.
 ## Fontos megjegyzés
 
 Ha a repository publikus, maga a HTML forráskód továbbra is elérhető a repository-n keresztül. A Basic Auth a futó web endpoint védelmét adja.
+
+## Publikus megtekintéshez beépített HTML jelszókérés
+
+- A `transitplus-berkalk-demo.html` induláskor jelszót kér (kliensoldali kapu).
+- Alap jelszó: `transit2026`
+
+Jelszócsere lépései:
+
+1. Készíts SHA-256 hash-t az új jelszóról.
+2. Cseréld a `GATE_HASH` értékét a `transitplus-berkalk-demo.html` fájl végén.
+3. Commit + push után a publikus linken már az új jelszó lesz érvényes.
+
+Példa hash generálásra:
+
+	node -e "const c=require('crypto');console.log(c.createHash('sha256').update('uj-jelszo').digest('hex'))"
+
+Megjegyzés: ez csak gyenge, kliensoldali védelem. Érzékeny adatra továbbra is szerveroldali hitelesítés javasolt.
