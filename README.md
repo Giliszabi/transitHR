@@ -39,7 +39,7 @@ Ha a repository publikus, maga a HTML forráskód továbbra is elérhető a repo
 ## Publikus megtekintéshez beépített HTML jelszókérés
 
 - A `transitplus-berkalk-demo.html` induláskor jelszót kér (kliensoldali kapu).
-- Alap jelszó: `transit2026`
+- Alap jelszó: `SDNt6S2e8quIWoQm`
 
 Jelszócsere lépései:
 
